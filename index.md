@@ -21,3 +21,8 @@ I enjoy **programming**, *gaming*, and learning new things.
 ## What I Learned
 
 GitHub Pages allows me to create a public website using Markdown.
+
+
+## My Favorite Picture
+
+![My Favorite Picture](t1.jpg)
